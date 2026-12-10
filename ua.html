@@ -1,0 +1,867 @@
+<!DOCTYPE html>
+
+<html lang="uk">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Персоналізовані онлайн-заняття з англійської та німецької мов з Марією." name="description"/>
+<title>Languages with Maria | Викладачка англійської та німецької мов</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&amp;family=Montserrat:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<style>
+
+        /* Основные цвета */
+
+        :root {
+            --background: #FAF6EF;
+            --terracotta: #AD6B52;
+            --terracotta-dark: #8D503B;
+            --beige: #E9D9C9;
+            --cream: #FFFDF8;
+            --text: #443B35;
+            --muted: #776A61;
+            --olive: #899377;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: var(--background);
+            color: var(--text);
+            font-family: 'Montserrat', sans-serif;
+            line-height: 1.8;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-weight: 400;
+            line-height: 1.3;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            width: 88%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        section {
+            padding: 90px 0;
+            scroll-margin-top: 90px;
+        }
+
+        .subtitle {
+            color: var(--terracotta);
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-size: 12px;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        .section-title {
+            font-size: 42px;
+            margin-bottom: 30px;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 14px 28px;
+            background: var(--terracotta);
+            color: white;
+            border: 1px solid var(--terracotta);
+            border-radius: 6px;
+            font-size: 14px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .button:hover {
+            background: var(--terracotta-dark);
+            transform: translateY(-3px);
+        }
+
+        .button-outline {
+            background: transparent;
+            color: var(--terracotta);
+        }
+
+        .button-outline:hover {
+            color: white;
+        }
+
+        /* Навигация */
+
+        header {
+            background: var(--background);
+            border-bottom: 1px solid var(--beige);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 22px 0;
+            gap: 20px;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 26px;
+            color: var(--terracotta);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 25px;
+            list-style: none;
+            font-size: 13px;
+        }
+
+        .nav-links a:hover {
+            color: var(--terracotta);
+        }
+
+        /* Главный экран */
+
+        .hero {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            align-items: center;
+            gap: 70px;
+            min-height: 620px;
+        }
+
+        .hero h1 {
+            font-size: clamp(42px, 5vw, 72px);
+            margin-bottom: 25px;
+        }
+
+        .hero h1 span {
+            color: var(--terracotta);
+            font-style: italic;
+        }
+
+        .hero p {
+            color: var(--muted);
+            max-width: 530px;
+            margin-bottom: 30px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .hero-photo {
+            width: 100%;
+            max-width: 430px;
+            height: 520px;
+            object-fit: cover;
+            border-radius: 220px 220px 12px 12px;
+            background: var(--beige);
+            box-shadow: 18px 18px 0 #E9D9C9;
+        }
+
+        /* Квалификация */
+
+        .credentials {
+            background: var(--beige);
+            padding: 35px 0;
+        }
+
+        .credentials-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            text-align: center;
+            gap: 25px;
+        }
+
+        .credential h3 {
+            font-size: 23px;
+            color: var(--terracotta-dark);
+        }
+
+        .credential p {
+            font-size: 13px;
+        }
+
+        /* Обо мне */
+
+        .about {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 65px;
+            align-items: center;
+        }
+
+        .about img {
+            width: 100%;
+            height: 430px;
+            object-fit: cover;
+            border-radius: 12px;
+            background: var(--beige);
+        }
+
+        .about p {
+            margin-bottom: 20px;
+            color: var(--muted);
+        }
+
+        /* Курсы */
+
+        .courses-section {
+            background: #F0E7DB;
+        }
+
+        .section-heading {
+            text-align: center;
+            margin-bottom: 45px;
+        }
+
+        .courses-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+        }
+
+        .course-card {
+            background: var(--cream);
+            padding: 40px;
+            border: 1px solid var(--beige);
+            border-radius: 16px;
+            transition: 0.3s;
+        }
+
+        .course-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 30px #443b3510;
+        }
+
+        .course-number {
+            color: var(--terracotta);
+            font-size: 13px;
+            letter-spacing: 2px;
+        }
+
+        .course-card h3 {
+            font-size: 32px;
+            margin: 20px 0;
+        }
+
+        .course-card p {
+            color: var(--muted);
+        }
+
+        .course-card ul {
+            margin: 25px 0 30px;
+            list-style: none;
+        }
+
+        .course-card li {
+            padding: 9px 0;
+            border-bottom: 1px solid var(--beige);
+        }
+
+        .course-card li::before {
+            content: "✓";
+            color: var(--olive);
+            margin-right: 12px;
+        }
+
+        /* Методика преподавания */
+
+        .approach-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .approach-card {
+            padding: 30px;
+            border: 1px solid var(--beige);
+            border-radius: 12px;
+        }
+
+        .approach-card span {
+            color: var(--terracotta);
+            font-family: 'Playfair Display', serif;
+            font-size: 35px;
+        }
+
+        .approach-card h3 {
+            font-size: 23px;
+            margin: 15px 0;
+        }
+
+        .approach-card p {
+            font-size: 14px;
+            color: var(--muted);
+        }
+
+        /* Цитата */
+
+        .quote-section {
+            background: var(--terracotta);
+            color: white;
+            text-align: center;
+            padding: 65px 20px;
+        }
+
+        .quote-section blockquote {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(25px, 4vw, 40px);
+            font-style: italic;
+            max-width: 800px;
+            margin: auto;
+        }
+
+        /* Стоимость */
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .price-card {
+            background: var(--cream);
+            border: 1px solid var(--beige);
+            padding: 35px 25px;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        .price-card h3 {
+            font-size: 26px;
+            margin-bottom: 15px;
+        }
+
+        .price {
+            font-family: 'Playfair Display', serif;
+            font-size: 30px;
+            color: var(--terracotta);
+            margin: 20px 0;
+        }
+
+        .price-card p {
+            font-size: 14px;
+            margin-bottom: 25px;
+            color: var(--muted);
+        }
+
+        /* Часто задаваемые вопросы */
+
+        .faq-section {
+            background: #F0E7DB;
+        }
+
+        .faq-list {
+            max-width: 800px;
+            margin: auto;
+        }
+
+        details {
+            background: var(--cream);
+            padding: 20px 25px;
+            margin-bottom: 12px;
+            border-radius: 8px;
+        }
+
+        summary {
+            cursor: pointer;
+            font-weight: 500;
+        }
+
+        details p {
+            padding-top: 15px;
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        /* Контакты */
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+        }
+
+        .contact-info p {
+            color: var(--muted);
+            margin-bottom: 20px;
+        }
+
+        .contact-links {
+            list-style: none;
+            line-height: 2.8;
+        }
+
+        .contact-links a {
+            color: var(--terracotta);
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        label {
+            font-size: 13px;
+            font-weight: 500;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 14px;
+            border: 1px solid #D9C8B9;
+            border-radius: 6px;
+            background: var(--cream);
+            color: var(--text);
+            font-family: inherit;
+            font-size: 14px;
+        }
+
+        input:focus,
+        select:focus,
+        textarea:focus {
+            outline: 2px solid var(--terracotta);
+        }
+
+        textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        /* Нижняя часть сайта */
+
+        footer {
+            background: var(--beige);
+            padding: 45px 20px;
+            text-align: center;
+        }
+
+        footer h3 {
+            font-size: 28px;
+            color: var(--terracotta-dark);
+            margin-bottom: 12px;
+        }
+
+        footer p {
+            font-size: 13px;
+        }
+
+        .copyright {
+            margin-top: 25px;
+            color: var(--muted);
+            font-size: 11px;
+        }
+
+        /* Адаптация для планшетов и телефонов */
+
+        @media (max-width: 900px) {
+
+            .hero,
+            .about,
+            .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 35px;
+            }
+
+            .hero-photo {
+                display: block;
+                margin: auto;
+                height: 450px;
+            }
+
+            .approach-grid,
+            .pricing-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            nav {
+                flex-direction: column;
+            }
+
+            .nav-links {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+        }
+
+        @media (max-width: 600px) {
+
+            section {
+                padding: 55px 0;
+            }
+
+            .hero h1 {
+                font-size: 43px;
+            }
+
+            .hero-photo {
+                height: 370px;
+                max-width: 300px;
+            }
+
+            .courses-grid,
+            .approach-grid,
+            .pricing-grid,
+            .credentials-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .section-title {
+                font-size: 33px;
+            }
+
+            .course-card {
+                padding: 25px;
+            }
+
+            .nav-links {
+                gap: 12px;
+                font-size: 12px;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+
+    
+        .language-switch { display: flex; gap: 5px; align-items: center; border: 1px solid var(--terracotta); border-radius: 6px; padding: 4px; flex-shrink: 0; font-size: 13px; }
+        .language-switch a { padding: 5px 10px; border-radius: 4px; color: var(--terracotta-dark); }
+        .language-switch a[aria-current="page"] { background: var(--terracotta-dark); color: white; }
+        .language-switch a:focus-visible { outline: 2px solid var(--terracotta); }
+        @media (max-width: 1100px) { header nav { flex-wrap: wrap; } }
+</style>
+<link rel="alternate" hreflang="en" href="index.html">
+<link rel="alternate" hreflang="uk" href="ua.html">
+</head>
+<body>
+<!-- Навигация -->
+<header>
+<nav class="container">
+<a class="logo" href="#home">
+                Languages with Maria.
+            </a>
+<ul class="nav-links">
+<li><a href="#home">Головна</a></li>
+<li><a href="#about">Про мене</a></li>
+<li><a href="#courses">Курси</a></li>
+<li><a href="#pricing">Вартість</a></li>
+<li><a href="#contact">Контакти</a></li>
+</ul>
+<div class="language-switch" role="group" aria-label="Мова сайту"><a href="index.html" lang="en" hreflang="en">EN</a><a href="ua.html" lang="uk" hreflang="uk" aria-current="page">UA</a></div>
+</nav>
+</header>
+<main>
+<!-- Главный экран -->
+<section class="container hero" id="home">
+<div class="hero-content">
+<p class="subtitle">Англійська та німецька · Онлайн-заняття</p>
+<h1>Дві мови.<br/>
+<span>Безмежні можливості.</span>
+</h1>
+<p>Персоналізовані мовні заняття для допитливих. Навчайтеся впевнено, знаходьте свій голос і відкривайте світ.</p>
+<div class="hero-buttons">
+<a class="button" href="#contact">Записатися на заняття</a>
+<a class="button button-outline" href="#courses">Переглянути курси</a>
+</div>
+</div>
+<img alt="Марія — викладачка англійської та німецької мов" class="hero-photo" src="photos/maria1.jpg"/>
+</section>
+<!-- Квалификация -->
+<div class="credentials">
+<div class="container credentials-grid">
+<div class="credential">
+<h3>CELTA</h3>
+<p>Сертифікована викладачка англійської мови</p>
+</div>
+<div class="credential">
+<h3>Ступінь магістра</h3>
+<p>Англійська та німецька філологія</p>
+</div>
+<div class="credential">
+<h3>Сертифікати C1</h3>
+<p>Англійська (Cambridge/CAE) та німецька (Goethe-Institut)</p>
+</div>
+</div>
+</div>
+<!-- Обо мне -->
+<section class="container about" id="about">
+<img alt="Марія готує онлайн-заняття" loading="lazy" src="photos/maria.jpg"/>
+<div>
+<p class="subtitle">Трохи про мене</p>
+<h2 class="section-title">Привіт, я Марія.</h2>
+<p>Я викладачка англійської та німецької мов, маю ступінь магістра з англійської та німецької філології, кваліфікацію CELTA та сертифікати рівня C1 з англійської (Cambridge/CAE) і німецької (Goethe-Institut).</p>
+<p>Вважаю, що вивчення мови — це більше, ніж запам’ятовування слів і граматичних правил. Це відкриття нових культур, спілкування з людьми та впевненість у собі.</p>
+<p>Мої заняття поєднують комунікативний підхід, інтерактивні завдання та персоналізовані матеріали відповідно до ваших цілей.</p>
+<a class="button" href="#contact">Познайомімося</a>
+</div>
+</section>
+<!-- Курсы -->
+<section class="courses-section" id="courses">
+<div class="container">
+<div class="section-heading">
+<p class="subtitle">Знайдіть свій шлях до знань</p>
+<h2 class="section-title">Навчаймося разом.</h2>
+</div>
+<div class="courses-grid">
+<article class="course-card">
+<span class="course-number">01 / АНГЛІЙСЬКА</span>
+<h3>Англійська з упевненістю</h3>
+<p>Розвивайте впевненість і зробіть англійську природною частиною повсякденного життя.</p>
+<ul>
+<li>Загальна англійська</li>
+<li>Розмовна англійська</li>
+<li>Граматика та лексика</li>
+<li>Підготовка до іспитів</li>
+<li>Англійська для підлітків</li>
+</ul>
+<a class="button" href="#contact">Обрати англійську</a>
+</article>
+<article class="course-card">
+<span class="course-number">02 / НІМЕЦЬКА</span>
+<h3>Німецька із задоволенням</h3>
+<p>Відкривайте німецьку мову та навчайтеся із задоволенням і мотивацією.</p>
+<ul>
+<li>Німецька для початківців</li>
+<li>Німецька для підлітків</li>
+<li>Розмовна практика</li>
+<li>Граматика та лексика</li>
+<li>Підготовка до іспитів</li>
+</ul>
+<a class="button" href="#contact">Обрати німецьку</a>
+</article>
+</div>
+</div>
+</section>
+<!-- Методика преподавания -->
+<section class="container" id="approach">
+<div class="section-heading">
+<p class="subtitle">Моя філософія викладання</p>
+<h2 class="section-title">Навчання з метою.</h2>
+</div>
+<div class="approach-grid">
+<article class="approach-card">
+<span>01.</span>
+<h3>Персоналізовані заняття</h3>
+<p>Кожне заняття адаптоване до ваших інтересів, цілей та індивідуального темпу навчання.</p>
+</article>
+<article class="approach-card">
+<span>02.</span>
+<h3>Живе спілкування</h3>
+<p>Практикуйте змістовні розмови та використовуйте мову в реальних життєвих ситуаціях.</p>
+</article>
+<article class="approach-card">
+<span>03.</span>
+<h3>Навчання з упевненістю</h3>
+<p>Підтримувальна атмосфера, у якій помилки є природною частиною прогресу.</p>
+</article>
+<article class="approach-card">
+<span>04.</span>
+<h3>Інтерактивні матеріали</h3>
+<p>Автентичні тексти, відео, ігри та цікаві онлайн-завдання.</p>
+</article>
+<article class="approach-card">
+<span>05.</span>
+<h3>Чіткі цілі</h3>
+<p>Структурований план навчання з досяжними цілями.</p>
+</article>
+<article class="approach-card">
+<span>06.</span>
+<h3>Постійний прогрес</h3>
+<p>Регулярний зворотний зв’язок допоможе зрозуміти свої сильні сторони та вдосконалити навички.</p>
+</article>
+</div>
+</section>
+<!-- Цитата -->
+<section class="quote-section">
+<blockquote>«Нова мова — це новий спосіб пізнавати світ».</blockquote>
+</section>
+<!-- Стоимость -->
+<section class="container" id="pricing">
+<div class="section-heading">
+<p class="subtitle">Інвестуйте в себе</p>
+<h2 class="section-title">Оберіть свій формат навчання.</h2>
+</div>
+<div class="pricing-grid">
+<article class="price-card">
+<h3>Індивідуальні заняття</h3>
+<p>Заняття один на один відповідно до ваших особистих цілей.</p>
+<div class="price">За запитом</div>
+<p>Персоналізований план навчання</p>
+<a class="button" href="#contact">Записатися на заняття</a>
+</article>
+<article class="price-card">
+<h3>Парні заняття</h3>
+<p>Навчайтеся разом із другом або партнером.</p>
+<div class="price">За запитом</div>
+<p>Інтерактивне спілкування</p>
+<a class="button" href="#contact">Записатися на заняття</a>
+</article>
+<article class="price-card">
+<h3>Мінігрупи</h3>
+<p>Навчайтеся в дружній атмосфері співпраці.</p>
+<div class="price">За запитом</div>
+<p>Спільне навчання</p>
+<a class="button" href="#contact">Приєднатися до групи</a>
+</article>
+</div>
+</section>
+<!-- FAQ -->
+<section class="faq-section" id="faq">
+<div class="container">
+<div class="section-heading">
+<p class="subtitle">Корисно знати</p>
+<h2 class="section-title">Поширені запитання.</h2>
+</div>
+<div class="faq-list">
+<details>
+<summary>Чи проходять заняття онлайн?</summary>
+<p>Так. Усі заняття проходять онлайн.</p>
+</details>
+<details>
+<summary>Чи можна почати з нуля?</summary>
+<p>Так. Заняття можна адаптувати до вашого поточного рівня мови.</p>
+</details>
+<details>
+<summary>Скільки триває заняття?</summary>
+<p>Зв’яжіться зі мною, щоб обговорити доступні формати та тривалість занять.</p>
+</details>
+<details>
+<summary>Чи потрібно купувати підручники?</summary>
+<p>Ми обговоримо навчальні матеріали відповідно до вашого курсу та цілей.</p>
+</details>
+<details>
+<summary>Як записатися на заняття?</summary>
+<p>Зв’яжіться зі мною за контактами нижче.</p>
+</details>
+</div>
+</div>
+</section>
+<!-- Контакты -->
+<section class="container contact-grid" id="contact">
+<div class="contact-info">
+<p class="subtitle">Ваш шлях починається тут</p>
+<h2 class="section-title">Зв’яжімося.</h2>
+<p>Готові почати вивчати англійську або німецьку? Розкажіть про себе та свої мовні цілі.</p>
+<ul class="contact-links">
+<li>Електронна пошта:<a href="mailto:masha9751@gmail.com">
+                            masha9751@gmail.com
+                        </a>
+</li>
+<li>
+                        Telegram:
+                        <a href="https://t.me/yourprofesorica">
+                            @yourprofesorica
+                        </a>
+</li>
+<li>
+                        Instagram:
+                        <a href="https://www.instagram.com/mara_chumakovica/">
+                            mara_chumakovica
+                        </a>
+</li>
+</ul>
+</div>
+<form id="contact-form"
+      action="https://formspree.io/f/myejkvbp"
+      method="POST">
+<label for="name">Ваше ім’я</label>
+<input id="name" name="name" placeholder="Ваше ім’я" required="" type="text"/>
+<label for="email">Ваша електронна пошта</label>
+<input id="email" name="email" placeholder="Ваша електронна пошта" required="" type="email"/>
+<label for="language">Мова</label>
+<select id="language" name="language" required="">
+<option value="">Оберіть мову</option>
+<option value="English">Англійська</option>
+<option value="German">Німецька</option>
+</select>
+<label for="level">Поточний рівень</label>
+<select id="level" name="level" required="">
+<option value="">Оберіть свій рівень</option>
+<option value="Beginner">Початковий</option>
+<option value="A1">A1</option>
+<option value="A2">A2</option>
+<option value="B1">B1</option>
+<option value="B2">B2</option>
+<option value="C1">C1</option>
+<option value="Unknown">Не знаю свого рівня</option>
+</select>
+<label for="message">Ваші цілі навчання</label>
+<textarea id="message" name="message" placeholder="Розкажіть про свої цілі..." required=""></textarea>
+<button class="button" type="submit">Надіслати повідомлення</button>
+<p id="form-status" role="status"></p>
+</form>
+</section>
+</main>
+<!-- Footer -->
+<footer>
+<h3>Languages with Maria.</h3>
+<p>Викладачка англійської та німецької мов</p>
+<p>Вивчайте мови. Розширюйте свій світ.</p>
+<p class="copyright">© 2026 Марія Чумакова. Усі права захищено.</p>
+</footer>
+<script>
+    const form = document.getElementById("contact-form");
+    const status = document.getElementById("form-status");
+
+    form.addEventListener("submit", async function(event) {
+        event.preventDefault();
+
+        status.textContent = "Sending your message...";
+        status.style.color = "#AD6B52";
+
+        try {
+            const response = await fetch(form.action, {
+                method: "POST",
+                body: new FormData(form),
+                headers: {
+                    "Accept": "application/json"
+                }
+            });
+
+            if (response.ok) {
+                status.textContent =
+                    "Thank you! Your message has been sent successfully. I'll get back to you soon!";
+
+                status.style.color = "#899377";
+                form.reset();
+            } else {
+                status.textContent =
+                    "Something went wrong. Please try again.";
+
+                status.style.color = "#B44C43";
+            }
+
+        } catch (error) {
+            status.textContent =
+                "Connection error. Please try again later.";
+
+            status.style.color = "#B44C43";
+        }
+    });
+</script>
+</body>
+</html>
