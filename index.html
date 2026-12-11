@@ -181,26 +181,67 @@
 
         /* Квалификация */
 
-        .credentials {
-            background: var(--beige);
-            padding: 35px 0;
-        }
+       /* ===== LEARNING BENEFITS ===== */
 
-        .credentials-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            text-align: center;
-            gap: 25px;
-        }
+.credentials {
+    background: var(--beige);
+    padding: 30px 0;
+}
 
-        .credential h3 {
-            font-size: 23px;
-            color: var(--terracotta-dark);
-        }
+.credentials-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    text-align: center;
+    gap: 25px;
+}
 
-        .credential p {
-            font-size: 13px;
-        }
+.credential {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.credential-icon {
+    width: 32px;
+    height: 32px;
+    color: #8D503B;
+    stroke-width: 1.4;
+    margin-bottom: 10px;
+}
+
+.credential h3 {
+    font-size: 23px;
+    color: var(--terracotta-dark);
+    margin-bottom: 6px;
+}
+
+.credential p {
+    font-size: 13px;
+    line-height: 1.6;
+    color: #776A61;
+    max-width: 280px;
+}
+
+@media (max-width: 600px) {
+
+    .credentials {
+        padding: 25px 0;
+    }
+
+    .credentials-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .credential h3 {
+        font-size: 21px;
+    }
+
+    .credential-icon {
+        width: 28px;
+        height: 28px;
+    }
+}
 
         /* Обо мне */
 
@@ -717,17 +758,119 @@
         font-size: 20px;
     }
 }
+/* ===== BRAND LOGO ===== */
+
+.brand-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    flex-shrink: 0;
+}
+
+.brand-logo img {
+    width: 65px;
+    height: 50px;
+    object-fit: contain;
+}
+
+.brand-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    font-weight: 400;
+    color: #443B35;
+    white-space: nowrap;
+}
+
+.brand-name em {
+    color: #AD6B52;
+    font-weight: 400;
+}
+
+/* ===== FOOTER LOGO ===== */
+
+.footer-brand {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.footer-logo {
+    display: block;
+    width: 280px;
+    max-width: 85%;
+    height: auto;
+    margin: 0 auto;
+}
+
+/* ===== MOBILE ADAPTATION ===== */
+
+@media (max-width: 768px) {
+
+    .brand-logo {
+        justify-content: center;
+        gap: 8px;
+    }
+
+    .brand-logo img {
+        width: 50px;
+        height: 40px;
+    }
+
+    .brand-name {
+        font-size: 20px;
+    }
+
+    .footer-logo {
+        width: 220px;
+    }
+
+    .footer-brand {
+        margin-bottom: 15px;
+    }
+}
+
+@media (max-width: 380px) {
+
+    .brand-name {
+        font-size: 17px;
+    }
+
+    .brand-logo img {
+        width: 40px;
+        height: 35px;
+    }
+}
 </style>
 <link href="index.html" hreflang="en" rel="alternate"/>
 <link href="ua.html" hreflang="uk" rel="alternate"/>
 <link href="level-test.css" rel="stylesheet"/>
+<script src="https://unpkg.com/lucide@latest"></script>
+<!-- Website Favicon -->
+
+<link rel="icon"
+      type="image/png"
+      href="photos/favicon.png">
+
+<link rel="apple-touch-icon"
+      href="photos/favicon.png">
 </head>
 <body>
 <!-- Навигация -->
 <header>
 <nav class="container">
 <a class="logo" href="#home">
-                Languages with Maria.
+                <a href="#home" class="brand-logo">
+
+    <img src="photos/logo-cat.png"
+         alt="Languages with Maria logo">
+
+    <span class="brand-name">
+        Languages with <em>Maria.</em>
+    </span>
+
+</a>
             </a>
 <ul class="nav-links">
 <li><a href="#home">Головна</a></li>
@@ -760,21 +903,36 @@
 <img alt="Марія — викладачка англійської та німецької мов" class="hero-photo" src="photos/maria1.jpg"/>
 </section>
 <!-- Квалификация -->
+<!-- Преимущества обучения -->
+
 <div class="credentials">
-<div class="container credentials-grid">
-<div class="credential">
-<h3>Сертифікована викладачка англійської мови</h3>
-<p>Cambridge CELTA, TKT: Young Learners</p>
-</div>
-<div class="credential">
-<h3>Ступінь магістра</h3>
-<p>Англійська та німецька філологія</p>
-</div>
-<div class="credential">
-<h3>Сертифікати</h3>
-<p>Англійська (Cambridge C1 Advanced (CAE)) та німецька (Goethe-Zertifikat C1)</p>
-</div>
-</div>
+    <div class="container credentials-grid">
+
+        <div class="credential">
+            <i data-lucide="messages-square"
+               class="credential-icon"></i>
+
+            <h3>Живе спілкування</h3>
+            <p>Більше практики, менше мовних бар’єрів</p>
+        </div>
+
+        <div class="credential">
+            <i data-lucide="target"
+               class="credential-icon"></i>
+
+            <h3>Індивідуальний підхід</h3>
+            <p>Навчання відповідно до ваших цілей та потреб</p>
+        </div>
+
+        <div class="credential">
+            <i data-lucide="laptop"
+               class="credential-icon"></i>
+
+            <h3>Зручний онлайн-формат</h3>
+            <p>Навчайтеся з будь-якої точки світу</p>
+        </div>
+
+    </div>
 </div>
 <!-- Обо мне -->
 <section class="container about" id="about">
@@ -1022,8 +1180,17 @@
 </main>
 <!-- Footer -->
 <footer>
-<h3>Languages with Maria.</h3>
-<p>Викладачка англійської та німецької мов</p>
+    <div class="footer-brand">
+
+    <a href="#home">
+        <img src="photos/logo-full.png"
+             alt="Languages with Maria"
+             class="footer-logo">
+    </a>
+
+</div>
+
+
 <p>Вивчайте мови. Розширюйте свій світ.</p>
 <p class="copyright">© 2026 Марія Чумакова. Усі права захищено.</p>
 </footer>
@@ -1068,5 +1235,8 @@
     });
 </script>
 <script src="level-test.js"></script>
+<script>
+    lucide.createIcons();
+</script>
 </body>
 </html>
