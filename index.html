@@ -562,6 +562,7 @@
 </style>
 <link rel="alternate" hreflang="en" href="index.html">
 <link rel="alternate" hreflang="uk" href="ua.html">
+<link rel="stylesheet" href="level-test.css">
 </head>
 
 <body>
@@ -579,7 +580,8 @@
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About me</a></li>
                 <li><a href="#courses">Courses</a></li>
-                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#level-test">Level Test</a></li>
+<li><a href="#pricing">Pricing</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
 
@@ -863,7 +865,8 @@
 
         <!-- Стоимость -->
 
-        <section id="pricing" class="container">
+        <section id="level-test" class="container"><div class="section-heading"><p class="subtitle">Free placement test</p><h2 class="section-title">Discover your language level.</h2><p>Choose a language and answer 10 questions.</p></div><div class="quiz-panel"><div class="quiz-choices"><button type="button" class="button button-outline" data-quiz-language="English">English</button><button type="button" class="button button-outline" data-quiz-language="German">Deutsch</button></div><p class="quiz-count" aria-live="polite">0 / 10</p><progress class="quiz-progress" max="10" value="0" aria-label="Progress"></progress><form><div class="quiz-questions"></div><button class="button" type="submit" disabled>Discover my level</button></form><div class="quiz-result" tabindex="-1" hidden><p>Your estimated level</p><h3></h3><p class="quiz-score"></p><p>This short grammar and vocabulary test is not an official CEFR assessment.</p><div class="quiz-choices"><a href="#contact" class="button quiz-book">Book a lesson</a><button type="button" class="button button-outline quiz-retry">Try again</button></div></div></div></section>
+<section id="pricing" class="container">
 
             <div class="section-heading">
 
@@ -1026,6 +1029,10 @@
                             masha9751@gmail.com
                         </a>
                     </li>
+                    <li>Phone:
+                       
+                            +38(063)-594-19-65
+                        </a>
 
                     <li>
                         Telegram:
@@ -1097,7 +1104,8 @@
                     Send a message
                 </button>
 
-                <p id="form-status" role="status"></p>
+                <input type="hidden" name="placement_test" value="">
+<p id="form-status" role="status"></p>
 
             </form>
 
@@ -1162,5 +1170,6 @@
         }
     });
 </script>
+<script src="level-test.js"></script>
 </body>
 </html>

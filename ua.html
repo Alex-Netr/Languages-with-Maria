@@ -556,6 +556,7 @@
 </style>
 <link rel="alternate" hreflang="en" href="index.html">
 <link rel="alternate" hreflang="uk" href="ua.html">
+<link rel="stylesheet" href="level-test.css">
 </head>
 <body>
 <!-- Навигация -->
@@ -568,6 +569,7 @@
 <li><a href="#home">Головна</a></li>
 <li><a href="#about">Про мене</a></li>
 <li><a href="#courses">Курси</a></li>
+<li><a href="#level-test">Тест на рівень</a></li>
 <li><a href="#pricing">Вартість</a></li>
 <li><a href="#contact">Контакти</a></li>
 </ul>
@@ -700,6 +702,7 @@
 <blockquote>«Нова мова — це новий спосіб пізнавати світ».</blockquote>
 </section>
 <!-- Стоимость -->
+<section id="level-test" class="container"><div class="section-heading"><p class="subtitle">Безкоштовний тест</p><h2 class="section-title">Перевірте свій рівень мови.</h2><p>Оберіть мову та дайте відповіді на 10 запитань.</p></div><div class="quiz-panel"><div class="quiz-choices"><button type="button" class="button button-outline" data-quiz-language="English">English</button><button type="button" class="button button-outline" data-quiz-language="German">Deutsch</button></div><p class="quiz-count" aria-live="polite">0 / 10</p><progress class="quiz-progress" max="10" value="0" aria-label="Прогрес"></progress><form><div class="quiz-questions"></div><button class="button" type="submit" disabled>Дізнатися свій рівень</button></form><div class="quiz-result" tabindex="-1" hidden><p>Ваш орієнтовний рівень</p><h3></h3><p class="quiz-score"></p><p>Цей короткий тест з граматики та лексики не є офіційним визначенням рівня CEFR.</p><div class="quiz-choices"><a href="#contact" class="button quiz-book">Записатися на заняття</a><button type="button" class="button button-outline quiz-retry">Пройти ще раз</button></div></div></div></section>
 <section class="container" id="pricing">
 <div class="section-heading">
 <p class="subtitle">Інвестуйте в себе</p>
@@ -764,11 +767,16 @@
 <section class="container contact-grid" id="contact">
 <div class="contact-info">
 <p class="subtitle">Ваш шлях починається тут</p>
-<h2 class="section-title">Зв’яжімося.</h2>
+<h2 class="section-title">Будемо на зв'язку.</h2>
 <p>Готові почати вивчати англійську або німецьку? Розкажіть про себе та свої мовні цілі.</p>
 <ul class="contact-links">
 <li>Електронна пошта:<a href="mailto:masha9751@gmail.com">
                             masha9751@gmail.com
+                        </a>
+
+                        <li>Телефон:
+                       
+                            +38(063)-594-19-65
                         </a>
 </li>
 <li>
@@ -812,6 +820,7 @@
 <label for="message">Ваші цілі навчання</label>
 <textarea id="message" name="message" placeholder="Розкажіть про свої цілі..." required=""></textarea>
 <button class="button" type="submit">Надіслати повідомлення</button>
+<input type="hidden" name="placement_test" value="">
 <p id="form-status" role="status"></p>
 </form>
 </section>
@@ -863,5 +872,6 @@
         }
     });
 </script>
+<script src="level-test.js"></script>
 </body>
 </html>

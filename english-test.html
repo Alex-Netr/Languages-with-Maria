@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>English Placement Test | Languages with Maria</title><style>
+
+        /* Основные цвета */
+
+        :root {
+            --background: #FAF6EF;
+            --terracotta: #AD6B52;
+            --terracotta-dark: #8D503B;
+            --beige: #E9D9C9;
+            --cream: #FFFDF8;
+            --text: #443B35;
+            --muted: #776A61;
+            --olive: #899377;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: var(--background);
+            color: var(--text);
+            font-family: 'Montserrat', sans-serif;
+            line-height: 1.8;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-weight: 400;
+            line-height: 1.3;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            width: 88%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        section {
+            padding: 90px 0;
+            scroll-margin-top: 90px;
+        }
+
+        .subtitle {
+            color: var(--terracotta);
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-size: 12px;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        .section-title {
+            font-size: 42px;
+            margin-bottom: 30px;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 14px 28px;
+            background: var(--terracotta);
+            color: white;
+            border: 1px solid var(--terracotta);
+            border-radius: 6px;
+            font-size: 14px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .button:hover {
+            background: var(--terracotta-dark);
+            transform: translateY(-3px);
+        }
+
+        .button-outline {
+            background: transparent;
+            color: var(--terracotta);
+        }
+
+        .button-outline:hover {
+            color: white;
+        }
+
+        /* Навигация */
+
+        header {
+            background: var(--background);
+            border-bottom: 1px solid var(--beige);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 22px 0;
+            gap: 20px;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 26px;
+            color: var(--terracotta);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 25px;
+            list-style: none;
+            font-size: 13px;
+        }
+
+        .nav-links a:hover {
+            color: var(--terracotta);
+        }
+
+        /* Главный экран */
+
+        .hero {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            align-items: center;
+            gap: 70px;
+            min-height: 620px;
+        }
+
+        .hero h1 {
+            font-size: clamp(42px, 5vw, 72px);
+            margin-bottom: 25px;
+        }
+
+        .hero h1 span {
+            color: var(--terracotta);
+            font-style: italic;
+        }
+
+        .hero p {
+            color: var(--muted);
+            max-width: 530px;
+            margin-bottom: 30px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .hero-photo {
+            width: 100%;
+            max-width: 430px;
+            height: 520px;
+            object-fit: cover;
+            border-radius: 220px 220px 12px 12px;
+            background: var(--beige);
+            box-shadow: 18px 18px 0 #E9D9C9;
+        }
+
+        /* Квалификация */
+
+        .credentials {
+            background: var(--beige);
+            padding: 35px 0;
+        }
+
+        .credentials-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            text-align: center;
+            gap: 25px;
+        }
+
+        .credential h3 {
+            font-size: 23px;
+            color: var(--terracotta-dark);
+        }
+
+        .credential p {
+            font-size: 13px;
+        }
+
+        /* Обо мне */
+
+        .about {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 65px;
+            align-items: center;
+        }
+
+        .about img {
+            width: 100%;
+            height: 430px;
+            object-fit: cover;
+            border-radius: 12px;
+            background: var(--beige);
+        }
+
+        .about p {
+            margin-bottom: 20px;
+            color: var(--muted);
+        }
+
+        /* Курсы */
+
+        .courses-section {
+            background: #F0E7DB;
+        }
+
+        .section-heading {
+            text-align: center;
+            margin-bottom: 45px;
+        }
+
+        .courses-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+        }
+
+        .course-card {
+            background: var(--cream);
+            padding: 40px;
+            border: 1px solid var(--beige);
+            border-radius: 16px;
+            transition: 0.3s;
+        }
+
+        .course-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 30px #443b3510;
+        }
+
+        .course-number {
+            color: var(--terracotta);
+            font-size: 13px;
+            letter-spacing: 2px;
+        }
+
+        .course-card h3 {
+            font-size: 32px;
+            margin: 20px 0;
+        }
+
+        .course-card p {
+            color: var(--muted);
+        }
+
+        .course-card ul {
+            margin: 25px 0 30px;
+            list-style: none;
+        }
+
+        .course-card li {
+            padding: 9px 0;
+            border-bottom: 1px solid var(--beige);
+        }
+
+        .course-card li::before {
+            content: "✓";
+            color: var(--olive);
+            margin-right: 12px;
+        }
+
+        /* Методика преподавания */
+
+        .approach-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .approach-card {
+            padding: 30px;
+            border: 1px solid var(--beige);
+            border-radius: 12px;
+        }
+
+        .approach-card span {
+            color: var(--terracotta);
+            font-family: 'Playfair Display', serif;
+            font-size: 35px;
+        }
+
+        .approach-card h3 {
+            font-size: 23px;
+            margin: 15px 0;
+        }
+
+        .approach-card p {
+            font-size: 14px;
+            color: var(--muted);
+        }
+
+        /* Цитата */
+
+        .quote-section {
+            background: var(--terracotta);
+            color: white;
+            text-align: center;
+            padding: 65px 20px;
+        }
+
+        .quote-section blockquote {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(25px, 4vw, 40px);
+            font-style: italic;
+            max-width: 800px;
+            margin: auto;
+        }
+
+        /* Стоимость */
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .price-card {
+            background: var(--cream);
+            border: 1px solid var(--beige);
+            padding: 35px 25px;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        .price-card h3 {
+            font-size: 26px;
+            margin-bottom: 15px;
+        }
+
+        .price {
+            font-family: 'Playfair Display', serif;
+            font-size: 30px;
+            color: var(--terracotta);
+            margin: 20px 0;
+        }
+
+        .price-card p {
+            font-size: 14px;
+            margin-bottom: 25px;
+            color: var(--muted);
+        }
+
+        /* Часто задаваемые вопросы */
+
+        .faq-section {
+            background: #F0E7DB;
+        }
+
+        .faq-list {
+            max-width: 800px;
+            margin: auto;
+        }
+
+        details {
+            background: var(--cream);
+            padding: 20px 25px;
+            margin-bottom: 12px;
+            border-radius: 8px;
+        }
+
+        summary {
+            cursor: pointer;
+            font-weight: 500;
+        }
+
+        details p {
+            padding-top: 15px;
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        /* Контакты */
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+        }
+
+        .contact-info p {
+            color: var(--muted);
+            margin-bottom: 20px;
+        }
+
+        .contact-links {
+            list-style: none;
+            line-height: 2.8;
+        }
+
+        .contact-links a {
+            color: var(--terracotta);
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        label {
+            font-size: 13px;
+            font-weight: 500;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 14px;
+            border: 1px solid #D9C8B9;
+            border-radius: 6px;
+            background: var(--cream);
+            color: var(--text);
+            font-family: inherit;
+            font-size: 14px;
+        }
+
+        input:focus,
+        select:focus,
+        textarea:focus {
+            outline: 2px solid var(--terracotta);
+        }
+
+        textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        /* Нижняя часть сайта */
+
+        footer {
+            background: var(--beige);
+            padding: 45px 20px;
+            text-align: center;
+        }
+
+        footer h3 {
+            font-size: 28px;
+            color: var(--terracotta-dark);
+            margin-bottom: 12px;
+        }
+
+        footer p {
+            font-size: 13px;
+        }
+
+        .copyright {
+            margin-top: 25px;
+            color: var(--muted);
+            font-size: 11px;
+        }
+
+        /* Адаптация для планшетов и телефонов */
+
+        @media (max-width: 900px) {
+
+            .hero,
+            .about,
+            .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 35px;
+            }
+
+            .hero-photo {
+                display: block;
+                margin: auto;
+                height: 450px;
+            }
+
+            .approach-grid,
+            .pricing-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            nav {
+                flex-direction: column;
+            }
+
+            .nav-links {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+        }
+
+        @media (max-width: 600px) {
+
+            section {
+                padding: 55px 0;
+            }
+
+            .hero h1 {
+                font-size: 43px;
+            }
+
+            .hero-photo {
+                height: 370px;
+                max-width: 300px;
+            }
+
+            .courses-grid,
+            .approach-grid,
+            .pricing-grid,
+            .credentials-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .section-title {
+                font-size: 33px;
+            }
+
+            .course-card {
+                padding: 25px;
+            }
+
+            .nav-links {
+                gap: 12px;
+                font-size: 12px;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+
+    
+        .language-switch { display: flex; gap: 5px; align-items: center; border: 1px solid var(--terracotta); border-radius: 6px; padding: 4px; flex-shrink: 0; font-size: 13px; }
+        .language-switch a { padding: 5px 10px; border-radius: 4px; color: var(--terracotta-dark); }
+        .language-switch a[aria-current="page"] { background: var(--terracotta-dark); color: white; }
+        .language-switch a:focus-visible { outline: 2px solid var(--terracotta); }
+        @media (max-width: 1100px) { header nav { flex-wrap: wrap; } }
+#level-test .quiz-panel{max-width:760px;margin:auto;background:var(--cream);border:1px solid var(--beige);border-radius:16px;padding:clamp(18px,4vw,40px)}.quiz-choices{display:flex;gap:12px;flex-wrap:wrap;margin:20px 0}.quiz-choices button[aria-pressed=true]{background:var(--terracotta-dark);color:white}.quiz-question{border:1px solid var(--beige);border-radius:10px;padding:18px;margin:15px 0;min-width:0}.quiz-question legend{font-weight:600;padding:0 8px}.quiz-question label{display:flex;align-items:center;gap:10px;padding:8px;cursor:pointer}.quiz-question input{width:auto;accent-color:var(--terracotta)}.quiz-question .correct{color:#48633c;font-weight:600}.quiz-question .incorrect{color:#a43b35}.quiz-progress{width:100%;accent-color:var(--terracotta);height:12px}.quiz-result{margin-top:24px;border-top:1px solid var(--beige);padding-top:24px}.quiz-result h3{font-size:36px;color:var(--terracotta-dark)}#level-test [hidden]{display:none!important}#level-test button:disabled{opacity:.5;cursor:not-allowed}
+</style></head><body><header><nav class="container"><a class="logo" href="index.html">Languages with Maria.</a><a href="index.html">Back to home</a></nav></header><main><section id="level-test" class="container"><div class="section-heading"><p class="subtitle">Free placement test</p><h2 class="section-title">Discover your English level.</h2><p>Answer 10 questions to discover your estimated English level.</p></div><div class="quiz-panel"><p class="quiz-count" aria-live="polite">0 / 10</p><progress class="quiz-progress" max="10" value="0" aria-label="Progress"></progress><form><div class="quiz-questions"></div><button class="button" type="submit" disabled>Discover my level</button></form><div class="quiz-result" tabindex="-1" hidden><p>Your estimated level</p><h3></h3><p class="quiz-score"></p><p>This short grammar and vocabulary test is not an official CEFR assessment.</p><div class="quiz-choices"><a href="index.html#contact" class="button quiz-book">Book a lesson</a><button type="button" class="button button-outline quiz-retry">Try again</button></div></div></div></section></main><script>
+const quizData = {"English": [["My sister ___ a teacher.", ["am", "is", "are", "be"], 1], ["He usually ___ to work by bus.", ["go", "going", "goes", "gone"], 2], ["We ___ to Italy last summer.", ["went", "go", "have go", "going"], 0], ["There isn't ___ milk in the fridge.", ["many", "some", "a few", "any"], 3], ["I've lived here ___ 2020.", ["for", "during", "since", "from"], 2], ["If I had more free time, I ___ another language.", ["learn", "would learn", "will learn", "had learned"], 1], ["The report must ___ by Friday.", ["be submitted", "submit", "be submitting", "have submit"], 0], ["I wish I ___ so much money yesterday.", ["didn't spend", "wouldn't spend", "don't spend", "hadn't spent"], 3], ["Not until I got home ___ that I'd lost my keys.", ["I realised", "had I realise", "did I realise", "I had realise"], 2], ["His explanation was so ___ that it raised more questions than it answered.", ["straightforward", "ambiguous", "coherent", "explicit"], 1]]};
+(()=>{
+const root=document.querySelector('#level-test'); if(!root)return;
+const uk=document.documentElement.lang==='uk';
+const t=(en,ua)=>uk?ua:en;
+const form=root.querySelector('form'), questions=root.querySelector('.quiz-questions'), progress=root.querySelector('progress'), count=root.querySelector('.quiz-count'), result=root.querySelector('.quiz-result'), submit=form.querySelector('button'), book=root.querySelector('.quiz-book'), retry=root.querySelector('.quiz-retry');
+let language='English';
+function update(){const n=form.querySelectorAll('input:checked').length;progress.value=n;count.textContent=n+' / 10';submit.disabled=n!==10;}
+function start(lang){language=lang;root.querySelectorAll('[data-quiz-language]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.quizLanguage===lang)));questions.replaceChildren();result.hidden=true;submit.hidden=false;
+quizData[lang].forEach(([prompt,opts,key],i)=>{const field=document.createElement('fieldset');field.className='quiz-question';const legend=document.createElement('legend');legend.textContent=(i+1)+'. '+prompt;field.append(legend);opts.forEach((opt,j)=>{const label=document.createElement('label'),input=document.createElement('input');input.type='radio';input.name='q'+i;input.value=j;input.required=true;label.append(input,document.createTextNode(opt));field.append(label);});questions.append(field);});update();}
+root.querySelectorAll('[data-quiz-language]').forEach(b=>b.addEventListener('click',()=>start(b.dataset.quizLanguage)));form.addEventListener('change',update);
+form.addEventListener('submit',e=>{e.preventDefault();if(form.querySelectorAll('input:checked').length!==10)return;let score=0;quizData[language].forEach((q,i)=>{const inputs=form.querySelectorAll('[name=q'+i+']');inputs.forEach((input,j)=>{if(j===q[2]){input.parentElement.classList.add('correct');input.parentElement.append(' ✓');if(input.checked)score++;}else if(input.checked){input.parentElement.classList.add('incorrect');input.parentElement.append(' ✗');}input.disabled=true;});});const level=score<=1?'A0–A1':score<=3?'A1':score<=5?'A2':score<=7?'B1':score<=9?'B2':'B2–C1';result.querySelector('h3').textContent=level;result.querySelector('.quiz-score').textContent=score+' / 10 '+t('correct answers','правильних відповідей');book.dataset.level=level;book.dataset.score=score;result.hidden=false;submit.hidden=true;result.focus();});
+retry.addEventListener('click',()=>{start(language);root.scrollIntoView();});book.addEventListener('click',()=>{const contact=document.querySelector('#contact-form');if(!contact)return;contact.querySelector('[name=language]').value=language;const level=book.dataset.level;const select=contact.querySelector('[name=level]');select.value=level==='A0–A1'?'Beginner':level==='B2–C1'?'B2':level;const hidden=contact.querySelector('[name=placement_test]');hidden.value=language+': '+book.dataset.score+'/10, '+level;});start(language);
+})();
+</script></body></html>
