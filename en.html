@@ -554,31 +554,28 @@
         }
 
     
-        .language-switch {
+.language-switch {
     display: flex;
     align-items: center;
-    gap: 10px;
-    border: none;
-    padding: 0;
+    gap: 4px;
+    border: 1px solid var(--terracotta);
+    border-radius: 6px;
+    padding: 4px;
 }
 
 .language-switch a {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    min-width: 45px;
-    padding: 8px 12px;
-    border: 1px solid var(--terracotta);
-    border-radius: 6px;
-    color: var(--terracotta);
+    padding: 6px 10px;
+    border: none;
+    border-radius: 4px;
+    color: var(--terracotta-dark);
     font-size: 13px;
+    text-decoration: none;
     transition: 0.3s;
 }
 
 .language-switch a.active {
     background: var(--terracotta-dark);
     color: white;
-    border-color: var(--terracotta-dark);
 }
 
 .language-switch a:hover {
@@ -612,9 +609,9 @@
                 <li><a href="#contact">Contact</a></li>
             </ul>
 
-     <div class="language-switch">
-    <a href="index.html">UA</a>
+   <div class="language-switch">
     <a href="en.html" class="active">EN</a>
+    <a href="index.html">UA</a>
 </div>
 </nav>
     </header>
