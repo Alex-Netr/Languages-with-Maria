@@ -542,11 +542,12 @@
             }
 
             .hero-buttons {
-    flex-direction: column;
-    align-items: flex-start;
-}
-}
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
 
+    
 .language-switch {
     display: flex;
     align-items: center;
@@ -555,7 +556,6 @@
     border-radius: 6px;
     padding: 4px;
 }
-
 
 .language-switch a {
     padding: 6px 10px;
@@ -583,10 +583,144 @@
         top: auto !important;
     }
 }
+/* ===== ABOUT ME SECTION ===== */
+
+.about-content {
+    color: #443B35;
+}
+
+.about-content .about-eyebrow {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #AD6B52;
+    margin-bottom: 10px;
+}
+
+.about-content .about-title {
+    font-size: clamp(36px, 4vw, 54px);
+    font-weight: 400;
+    line-height: 1.15;
+    margin-bottom: 15px;
+}
+
+.about-title em {
+    color: #AD6B52;
+    font-weight: 400;
+}
+
+.about-content p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #776A61;
+    margin-bottom: 10px;
+}
+
+.about-content .about-subtitle {
+    font-size: 26px;
+    font-weight: 400;
+    color: #443B35;
+    margin-top: 18px;
+    margin-bottom: 12px;
+}
+
+/* Qualifications */
+
+.qualifications {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.qualifications li {
+    position: relative;
+    padding-left: 32px;
+    margin-bottom: 8px;
+    line-height: 1.4;
+}
+
+.qualifications li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    top: 2px;
+    width: 22px;
+    height: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #EDE3D6;
+    color: #AD6B52;
+    border-radius: 50%;
+    font-size: 13px;
+}
+
+.qualifications strong {
+    display: block;
+    color: #8D503B;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.qualifications span {
+    display: block;
+    color: #776A61;
+    font-size: 14px;
+    margin-top: 1px;
+}
+
+/* Teaching philosophy */
+
+.about-philosophy {
+    border-top: 1px solid #DFD1C2;
+    margin-top: 18px;
+    padding-top: 0;
+}
+
+.about-quote {
+    border-left: 3px solid #AD6B52;
+    padding: 3px 0 3px 12px;
+    margin: 10px 0;
+    color: #AD6B52;
+    font-family: Georgia, serif;
+    font-size: 23px;
+    font-style: italic;
+    line-height: 1.4;
+}
+
+/* Mobile adaptation */
+
+@media (max-width: 600px) {
+
+    .about-content .about-title {
+        font-size: 38px;
+    }
+
+    .about-content .about-subtitle {
+        font-size: 24px;
+    }
+
+    .about-content p {
+        font-size: 15px;
+    }
+
+    .qualifications strong {
+        font-size: 15px;
+    }
+
+    .qualifications span {
+        font-size: 13px;
+    }
+
+    .about-quote {
+        font-size: 20px;
+    }
+}
 </style>
-<link rel="alternate" hreflang="en" href="index.html">
-<link rel="alternate" hreflang="uk" href="ua.html">
-<link rel="stylesheet" href="level-test.css">
+<link href="index.html" hreflang="en" rel="alternate"/>
+<link href="ua.html" hreflang="uk" rel="alternate"/>
+<link href="level-test.css" rel="stylesheet"/>
 </head>
 <body>
 <!-- Навигация -->
@@ -599,16 +733,14 @@
 <li><a href="#home">Головна</a></li>
 <li><a href="#about">Про мене</a></li>
 <li><a href="#courses">Курси</a></li>
-<li><a href="#level-test">Тест на рівень</a></li>
 <li><a href="#pricing">Вартість</a></li>
+<li><a href="#level-test">Тест на рівень</a></li>
 <li><a href="#contact">Контакти</a></li>
 </ul>
-
 <div class="language-switch">
-    <a href="en.html">EN</a>
-    <a href="index.html" class="active">UA</a>
+<a href="en.html">EN</a>
+<a class="active" href="index.html">UA</a>
 </div>
-
 </nav>
 </header>
 <main>
@@ -648,26 +780,57 @@
 <section class="container about" id="about">
 <img alt="Марія готує онлайн-заняття" loading="lazy" src="photos/maria.jpg"/>
 <div>
-<p class="subtitle">Трохи про мене</p>
-<h2 class="section-title">Привіт, я Марія.</h2>
-<p>Я викладачка англійської та німецької мов, маю ступінь магістра з англійської та німецької філології, кваліфікацію Cambridge CELTA і TKT: Young Learners та сертифікати з англійської (Cambridge C1 Advanced (CAE) і німецької (Goethe-Zertifikat C1).</p>
-<p>Вважаю, що вивчення мови — це більше, ніж запам’ятовування слів і граматичних правил. Це відкриття нових культур, спілкування з людьми та впевненість у собі.</p>
+<div class="about-content">
+<p class="about-eyebrow">Трохи про мене</p>
+<h2 class="about-title">Привіт, я <em>Марія.</em></h2>
+<p class="about-intro">Я викладачка англійської та німецької мов, яка допомагає учням впевнено спілкуватися іноземними мовами.</p>
+<h3 class="about-subtitle">Моя освіта та кваліфікації</h3>
+<ul class="qualifications">
+<li>
+<strong>Магістр</strong>
+<span>Англійська та німецька філологія</span>
+</li>
+<li>
+<strong>Cambridge CELTA</strong>
+<span>Міжнародна викладацька кваліфікація</span>
+</li>
+<li>
+<strong>Cambridge TKT: Young Learners</strong>
+<span>Методика викладання англійської мови дітям</span>
+</li>
+<li>
+<strong>Cambridge C1 Advanced (CAE)</strong>
+<span>Англійська мова · C1</span>
+</li>
+<li>
+<strong>Goethe-Zertifikat C1</strong>
+<span>Німецька мова · C1</span>
+</li>
+</ul>
+<div class="about-philosophy">
+<h3 class="about-subtitle">Моя філософія викладання</h3>
+<blockquote class="about-quote">Вивчення мови — це більше, ніж запам’ятовування слів і граматичних правил.</blockquote>
+<p>Це відкриття нових культур, спілкування з людьми та впевненість у собі.</p>
 <p>Мої заняття поєднують комунікативний підхід, інтерактивні завдання та персоналізовані матеріали відповідно до ваших цілей.</p>
-<a class="button" href="#contact">Познайомимось</a>
+</div>
+</div>
+<a class="button" href="#contact">Познайомимося</a>
 </div>
 </section>
 <!-- Курсы -->
 <section class="courses-section" id="courses">
 <div class="container">
 <div class="section-heading">
-<p class="subtitle">Знайдіть свій шлях до знань</p>
+<p class="subtitle">Знайдіть свій шлях у навчанні</p>
 <h2 class="section-title">Навчаймося разом.</h2>
 </div>
 <div class="courses-grid">
 <article class="course-card">
-<span class="course-number">01 / АНГЛІЙСЬКА</span>
+<span class="course-number">
+                            01 / ENGLISH
+                        </span>
 <h3>Англійська з упевненістю</h3>
-<p>Розвивайте впевненість і зробіть англійську природною частиною повсякденного життя.</p>
+<p>Почувайтеся впевнено та зробіть англійську природною частиною повсякденного життя.</p>
 <ul>
 <li>Загальна англійська</li>
 <li>Розмовна англійська</li>
@@ -675,12 +838,15 @@
 <li>Підготовка до іспитів</li>
 <li>Англійська для підлітків</li>
 </ul>
-<a class="button" href="#contact">Обрати англійську</a>
+<a class="button" href="#contact">Вивчати англійську</a>
 </article>
 <article class="course-card">
-<span class="course-number">02 / НІМЕЦЬКА</span>
+<span class="course-number">
+                            02 / DEUTSCH
+                        </span>
 <h3>Німецька із задоволенням</h3>
-<p>Відкривайте німецьку мову та навчайтеся із задоволенням і мотивацією.</p>
+<p>Entdecke die deutsche Sprache
+                            und lerne mit Freude und Motivation.</p>
 <ul>
 <li>Німецька для початківців</li>
 <li>Німецька для підлітків</li>
@@ -688,7 +854,7 @@
 <li>Граматика та лексика</li>
 <li>Підготовка до іспитів</li>
 </ul>
-<a class="button" href="#contact">Обрати німецьку</a>
+<a class="button" href="#contact">Вивчати німецьку</a>
 </article>
 </div>
 </div>
@@ -708,12 +874,12 @@
 <article class="approach-card">
 <span>02.</span>
 <h3>Живе спілкування</h3>
-<p>Практикуйте змістовні розмови та використовуйте мову в реальних життєвих ситуаціях.</p>
+<p>Практикуйте змістовні діалоги та використовуйте мову в реальних життєвих ситуаціях.</p>
 </article>
 <article class="approach-card">
 <span>03.</span>
 <h3>Навчання з упевненістю</h3>
-<p>Підтримувальна атмосфера, у якій помилки є природною частиною прогресу.</p>
+<p>Підтримувальна атмосфера, де помилки є природною частиною прогресу.</p>
 </article>
 <article class="approach-card">
 <span>04.</span>
@@ -728,7 +894,7 @@
 <article class="approach-card">
 <span>06.</span>
 <h3>Постійний прогрес</h3>
-<p>Регулярний зворотний зв’язок допоможе зрозуміти свої сильні сторони та вдосконалити навички.</p>
+<p>Регулярний зворотний зв’язок, який допомагає зрозуміти свої сильні сторони та вдосконалити навички.</p>
 </article>
 </div>
 </section>
@@ -737,7 +903,6 @@
 <blockquote>«Нова мова — це новий спосіб пізнавати світ».</blockquote>
 </section>
 <!-- Стоимость -->
-<section id="level-test" class="container"><div class="section-heading"><p class="subtitle">Безкоштовний тест</p><h2 class="section-title">Перевірте свій рівень мови.</h2><p>Оберіть мову та дайте відповіді на 10 запитань.</p></div><div class="quiz-panel"><div class="quiz-choices"><button type="button" class="button button-outline" data-quiz-language="English">English</button><button type="button" class="button button-outline" data-quiz-language="German">Deutsch</button></div><p class="quiz-count" aria-live="polite">0 / 10</p><progress class="quiz-progress" max="10" value="0" aria-label="Прогрес"></progress><form><div class="quiz-questions"></div><button class="button" type="submit" disabled>Дізнатися свій рівень</button></form><div class="quiz-result" tabindex="-1" hidden><p>Ваш орієнтовний рівень</p><h3></h3><p class="quiz-score"></p><p>Цей короткий тест з граматики та лексики не є офіційним визначенням рівня CEFR.</p><div class="quiz-choices"><a href="#contact" class="button quiz-book">Записатися на заняття</a><button type="button" class="button button-outline quiz-retry">Пройти ще раз</button></div></div></div></section>
 <section class="container" id="pricing">
 <div class="section-heading">
 <p class="subtitle">Інвестуйте в себе</p>
@@ -748,7 +913,7 @@
 <h3>Індивідуальні заняття</h3>
 <p>Заняття один на один відповідно до ваших особистих цілей.</p>
 <div class="price">За запитом</div>
-<p>Персоналізований план навчання</p>
+<p>Індивідуальний план навчання</p>
 <a class="button" href="#contact">Записатися на заняття</a>
 </article>
 <article class="price-card">
@@ -799,21 +964,18 @@
 </div>
 </section>
 <!-- Контакты -->
+<section class="container" id="level-test"><div class="section-heading"><p class="subtitle">Безкоштовний тест на рівень</p><h2 class="section-title">Дізнайтеся свій рівень мови.</h2><p>Оберіть мову та дайте відповіді на 10 запитань.</p></div><div class="quiz-panel"><div class="quiz-choices"><button class="button button-outline" data-quiz-language="English" type="button">Англійська</button><button class="button button-outline" data-quiz-language="German" type="button">Deutsch</button></div><p aria-live="polite" class="quiz-count">0 / 10</p><progress aria-label="Прогрес" class="quiz-progress" max="10" value="0"></progress><form><div class="quiz-questions"></div><button class="button" disabled="" type="submit">Дізнатися свій рівень</button></form><div class="quiz-result" hidden="" tabindex="-1"><p>Ваш орієнтовний рівень</p><h3></h3><p class="quiz-score"></p><p>Цей короткий тест з граматики та лексики не є офіційним оцінюванням за шкалою CEFR.</p><div class="quiz-choices"><a class="button quiz-book" href="#contact">Записатися на заняття</a><button class="button button-outline quiz-retry" type="button">Пройти ще раз</button></div></div></div></section>
 <section class="container contact-grid" id="contact">
 <div class="contact-info">
 <p class="subtitle">Ваш шлях починається тут</p>
-<h2 class="section-title">Будемо на зв'язку.</h2>
+<h2 class="section-title">Будемо на зв’язку.</h2>
 <p>Готові почати вивчати англійську або німецьку? Розкажіть про себе та свої мовні цілі.</p>
 <ul class="contact-links">
 <li>Електронна пошта:<a href="mailto:masha9751@gmail.com">
                             masha9751@gmail.com
                         </a>
-
-                        <li>Телефон:
-                       
-                            +38(063)-594-19-65
-                        </a>
 </li>
+<li>Телефон:<a href="tel:+380635941965">+38(063)-594-19-65</a></li>
 <li>
                         Telegram:
                         <a href="https://t.me/yourprofesorica">
@@ -828,9 +990,7 @@
 </li>
 </ul>
 </div>
-<form id="contact-form"
-      action="https://formspree.io/f/myejkvbp"
-      method="POST">
+<form action="https://formspree.io/f/myejkvbp" id="contact-form" method="POST">
 <label for="name">Ваше ім’я</label>
 <input id="name" name="name" placeholder="Ваше ім’я" required="" type="text"/>
 <label for="email">Ваша електронна пошта</label>
@@ -855,7 +1015,7 @@
 <label for="message">Ваші цілі навчання</label>
 <textarea id="message" name="message" placeholder="Розкажіть про свої цілі..." required=""></textarea>
 <button class="button" type="submit">Надіслати повідомлення</button>
-<input type="hidden" name="placement_test" value="">
+<input name="placement_test" type="hidden" value=""/>
 <p id="form-status" role="status"></p>
 </form>
 </section>
@@ -874,7 +1034,7 @@
     form.addEventListener("submit", async function(event) {
         event.preventDefault();
 
-        status.textContent = "Sending your message...";
+        status.textContent = "Надсилаємо повідомлення...";
         status.style.color = "#AD6B52";
 
         try {
@@ -888,20 +1048,20 @@
 
             if (response.ok) {
                 status.textContent =
-                    "Thank you! Your message has been sent successfully. I'll get back to you soon!";
+                    "Дякую! Ваше повідомлення успішно надіслано. Незабаром я з вами зв’яжуся!";
 
                 status.style.color = "#899377";
                 form.reset();
             } else {
                 status.textContent =
-                    "Something went wrong. Please try again.";
+                    "Щось пішло не так. Спробуйте ще раз.";
 
                 status.style.color = "#B44C43";
             }
 
         } catch (error) {
             status.textContent =
-                "Connection error. Please try again later.";
+                "Помилка з’єднання. Спробуйте пізніше.";
 
             status.style.color = "#B44C43";
         }

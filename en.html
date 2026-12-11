@@ -558,7 +558,7 @@
     display: flex;
     align-items: center;
     gap: 4px;
-    border: 1px solid var(--terracotta);
+    border: 1px solid #AD6B52;
     border-radius: 6px;
     padding: 4px;
 }
@@ -589,6 +589,140 @@
         top: auto !important;
     }
 }
+/* ===== ABOUT ME SECTION ===== */
+
+.about-content {
+    color: #443B35;
+}
+
+.about-content .about-eyebrow {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #AD6B52;
+    margin-bottom: 10px;
+}
+
+.about-content .about-title {
+    font-size: clamp(36px, 4vw, 54px);
+    font-weight: 400;
+    line-height: 1.15;
+    margin-bottom: 15px;
+}
+
+.about-title em {
+    color: #AD6B52;
+    font-weight: 400;
+}
+
+.about-content p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #776A61;
+    margin-bottom: 10px;
+}
+
+.about-content .about-subtitle {
+    font-size: 26px;
+    font-weight: 400;
+    color: #443B35;
+    margin-top: 18px;
+    margin-bottom: 12px;
+}
+
+/* Qualifications */
+
+.qualifications {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.qualifications li {
+    position: relative;
+    padding-left: 32px;
+    margin-bottom: 8px;
+    line-height: 1.4;
+}
+
+.qualifications li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    top: 2px;
+    width: 22px;
+    height: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #EDE3D6;
+    color: #AD6B52;
+    border-radius: 50%;
+    font-size: 13px;
+}
+
+.qualifications strong {
+    display: block;
+    color: #8D503B;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.qualifications span {
+    display: block;
+    color: #776A61;
+    font-size: 14px;
+    margin-top: 1px;
+}
+
+/* Teaching philosophy */
+
+.about-philosophy {
+    border-top: 1px solid #DFD1C2;
+    margin-top: 18px;
+    padding-top: 0;
+}
+
+.about-quote {
+    border-left: 3px solid #AD6B52;
+    padding: 3px 0 3px 12px;
+    margin: 10px 0;
+    color: #AD6B52;
+    font-family: Georgia, serif;
+    font-size: 23px;
+    font-style: italic;
+    line-height: 1.4;
+}
+
+/* Mobile adaptation */
+
+@media (max-width: 600px) {
+
+    .about-content .about-title {
+        font-size: 38px;
+    }
+
+    .about-content .about-subtitle {
+        font-size: 24px;
+    }
+
+    .about-content p {
+        font-size: 15px;
+    }
+
+    .qualifications strong {
+        font-size: 15px;
+    }
+
+    .qualifications span {
+        font-size: 13px;
+    }
+
+    .about-quote {
+        font-size: 20px;
+    }
+}
 </style>
 <link rel="alternate" hreflang="en" href="index.html">
 <link rel="alternate" hreflang="uk" href="ua.html">
@@ -610,8 +744,8 @@
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About me</a></li>
                 <li><a href="#courses">Courses</a></li>
+                <li><a href="#pricing">Pricing</a></li>
                 <li><a href="#level-test">Level Test</a></li>
-<li><a href="#pricing">Pricing</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
 
@@ -672,8 +806,8 @@
             <div class="container credentials-grid">
 
                 <div class="credential">
-                    <h3>CELTA</h3>
-                    <p>Certified English teacher</p>
+                    <h3>Certified English teacher</h3>
+                    <p>Cambridge CELTA, TKT: Young Learners</p>
                 </div>
 
                 <div class="credential">
@@ -682,8 +816,8 @@
                 </div>
 
                 <div class="credential">
-                    <h3>C1 Certificates</h3>
-                    <p>English (Cambridge/CAE) and German (Goethe-Institut)</p>
+                    <h3>Certificates</h3>
+                    <p>English (Cambridge C1 Advanced (CAE)) and German (Goethe-Zertifikat C1)</p>
                 </div>
 
             </div>
@@ -700,30 +834,89 @@
 
             <div>
 
-                <p class="subtitle">A little about me</p>
+               <div class="about-content">
 
-                <h2 class="section-title">
-                    Hello, I'm Maria.
-                </h2>
+    <p class="about-eyebrow">A little about me</p>
 
-                <p>
-                    I'm an English and German teacher with a
-                    Master's degree in English and Georman Philology and
-                    a CELTA qualification. C1-level certificates in English (Cambridge/CAE) and German (Goethe-Institut).
-                </p>
+    <h2 class="about-title">
+        Hi, I'm <em>Maria.</em>
+    </h2>
 
-                <p>
-                    I believe that learning a language is more
-                    than memorising vocabulary and grammar rules.
-                    It's about discovering new cultures, connecting
-                    with people and feeling confident in yourself.
-                </p>
+    <p class="about-intro">
+        I'm an English and German teacher who helps
+        learners communicate confidently in foreign
+        languages.
+    </p>
 
-                <p>
-                    My lessons combine a communicative approach,
-                    interactive activities and personalised materials
-                    adapted to your individual goals.
-                </p>
+    <h3 class="about-subtitle">
+        My Education and Qualifications
+    </h3>
+
+    <ul class="qualifications">
+
+        <li>
+            <strong>Master's Degree</strong>
+            <span>
+                English and German Philology
+            </span>
+        </li>
+
+        <li>
+            <strong>Cambridge CELTA</strong>
+            <span>
+                Internationally recognised teaching qualification
+            </span>
+        </li>
+
+        <li>
+            <strong>Cambridge TKT: Young Learners</strong>
+            <span>
+                Teaching English to young learners
+            </span>
+        </li>
+
+        <li>
+            <strong>Cambridge C1 Advanced (CAE)</strong>
+            <span>
+                English · C1 Level
+            </span>
+        </li>
+
+        <li>
+            <strong>Goethe-Zertifikat C1</strong>
+            <span>
+                German · C1 Level
+            </span>
+        </li>
+
+    </ul>
+
+    <div class="about-philosophy">
+
+        <h3 class="about-subtitle">
+            My Teaching Philosophy
+        </h3>
+
+        <blockquote class="about-quote">
+            Learning a language is about more than
+            memorising vocabulary and grammar rules.
+        </blockquote>
+
+        <p>
+            It's about discovering new cultures,
+            connecting with people and building
+            self-confidence.
+        </p>
+
+        <p>
+            My lessons combine a communicative approach,
+            interactive activities and personalised
+            learning materials tailored to your goals.
+        </p>
+
+    </div>
+
+</div>
 
                 <a href="#contact" class="button">
                     Let's meet
@@ -898,7 +1091,7 @@
 
         <!-- Стоимость -->
 
-        <section id="level-test" class="container"><div class="section-heading"><p class="subtitle">Free placement test</p><h2 class="section-title">Discover your language level.</h2><p>Choose a language and answer 10 questions.</p></div><div class="quiz-panel"><div class="quiz-choices"><button type="button" class="button button-outline" data-quiz-language="English">English</button><button type="button" class="button button-outline" data-quiz-language="German">Deutsch</button></div><p class="quiz-count" aria-live="polite">0 / 10</p><progress class="quiz-progress" max="10" value="0" aria-label="Progress"></progress><form><div class="quiz-questions"></div><button class="button" type="submit" disabled>Discover my level</button></form><div class="quiz-result" tabindex="-1" hidden><p>Your estimated level</p><h3></h3><p class="quiz-score"></p><p>This short grammar and vocabulary test is not an official CEFR assessment.</p><div class="quiz-choices"><a href="#contact" class="button quiz-book">Book a lesson</a><button type="button" class="button button-outline quiz-retry">Try again</button></div></div></div></section>
+        
 <section id="pricing" class="container">
 
             <div class="section-heading">
@@ -1039,6 +1232,8 @@
 
         <!-- Контакты -->
 
+        <section id="level-test" class="container"><div class="section-heading"><p class="subtitle">Free placement test</p><h2 class="section-title">Discover your language level.</h2><p>Choose a language and answer 10 questions.</p></div><div class="quiz-panel"><div class="quiz-choices"><button type="button" class="button button-outline" data-quiz-language="English">English</button><button type="button" class="button button-outline" data-quiz-language="German">Deutsch</button></div><p class="quiz-count" aria-live="polite">0 / 10</p><progress class="quiz-progress" max="10" value="0" aria-label="Progress"></progress><form><div class="quiz-questions"></div><button class="button" type="submit" disabled>Discover my level</button></form><div class="quiz-result" tabindex="-1" hidden><p>Your estimated level</p><h3></h3><p class="quiz-score"></p><p>This short grammar and vocabulary test is not an official CEFR assessment.</p><div class="quiz-choices"><a href="#contact" class="button quiz-book">Book a lesson</a><button type="button" class="button button-outline quiz-retry">Try again</button></div></div></div></section>
+
         <section id="contact" class="container contact-grid">
 
             <div class="contact-info">
@@ -1062,10 +1257,7 @@
                             masha9751@gmail.com
                         </a>
                     </li>
-                    <li>Phone:
-                       
-                            +38(063)-594-19-65
-                        </a>
+                    <li>Phone: <a href="tel:+380635941965">+38(063)-594-19-65</a></li>
 
                     <li>
                         Telegram:
